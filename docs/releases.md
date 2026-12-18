@@ -1,6 +1,6 @@
 # Releases: merge often, release on purpose
 
-Same process as Keel ([Keel's releases.md](https://github.com/SEARATS/RatsSeaPowerKeel/blob/main/docs/community/releases.md), with the diagram).
+Same process as Keel ([Keel's releases.md](https://github.com/SEARATS/sp-rats-keel/blob/main/docs/community/releases.md), with the diagram).
 Merging only collects work; a release is a snapshot we choose to make and ship to the Steam Workshop and GitHub together.
 
 ## Every merge
