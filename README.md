@@ -14,7 +14,7 @@ A Windows app that keeps several Sea Power installs on one PC, each with its own
 | Bug reports | [R.A.T.S. feedback board](https://hub.sewerlabs.dev/s/flotilla) |
 | Source | R.A.T.S. Source License, see `LICENSE` |
 
-![Flotilla](docs/flotilla.png)
+![Flotilla](https://raw.githubusercontent.com/SEARATS/sp-media/main/sp-flotilla/docs/flotilla.png)
 
 ## Features
 
