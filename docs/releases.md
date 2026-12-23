@@ -22,6 +22,7 @@ One release owner runs it on their own PC, start to finish.
 | 4 | Test round | one run in the test VM when code changed since the last tested build; findings get fixed, then back to step 2 with the same number |
 | 5 | Notes once | from the CHANGELOG bullets: GitHub release, Workshop change note, post with a picture |
 | 6 | Ship together | Workshop upload of the build from the tag; GitHub release of the same tag right after |
+| 6b | Virus scan on GitHub | the *Virus scan* workflow checks every file of the release; if one is flagged or has no result, the release becomes a draft again |
 | 7 | Tell people | the release owner posts; `main` gets a fresh empty `## Unreleased` |
 
 ## Which number
